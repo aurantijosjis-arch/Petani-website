@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/petani_muda_sleman_portal_berita_inovasi_2026/code.html"
+    },
+    {
+      "source": "/images/:path*",
+      "destination": "/petani_muda_sleman_portal_berita_inovasi_2026/images/:path*"
+    }
+  ]
+}
