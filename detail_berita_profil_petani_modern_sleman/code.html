@@ -1,0 +1,557 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Berita &amp; Profil Petani Modern Sleman — Petani Muda Sleman 2026</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'terracotta-harvest': '#C05630',
+        'sprout-bright': '#57806B',
+        'harvest-amber': '#D99B26',
+        'light-primary': '#012D1D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4332',
+        'light-on-primary-container': '#86AF99',
+        'light-secondary': '#526259',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D5E7DB',
+        'light-on-secondary-container': '#58685F',
+        'light-tertiary': '#4B1300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#702000',
+        'light-on-tertiary-container': '#FF8358',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#F9FAF6',
+        'light-surface-dim': '#DADAD7',
+        'light-surface-bright': '#F9FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F1',
+        'light-surface-container': '#EEEEEB',
+        'light-surface-container-high': '#E8E8E5',
+        'light-surface-container-highest': '#E2E3E0',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DDE4DE',
+        'light-on-surface-variant': '#414844',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C1C8C2',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F0F1EE',
+        'light-inverse-primary': '#A5D0B9',
+        'dark-primary': '#A5D0B9',
+        'dark-on-primary': '#0E3727',
+        'dark-primary-container': '#1B4332',
+        'dark-on-primary-container': '#86AF99',
+        'dark-secondary': '#B9CBBF',
+        'dark-on-secondary': '#25342C',
+        'dark-secondary-container': '#3D4D44',
+        'dark-on-secondary-container': '#ABBCB1',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#702000',
+        'dark-on-tertiary-container': '#FF8358',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E2E3E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383A38',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282A29',
+        'dark-surface-container-highest': '#333533',
+        'dark-on-surface': '#E2E3E0',
+        'dark-surface-variant': '#414844',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B938D',
+        'dark-outline-variant': '#414844',
+        'dark-inverse-surface': '#E2E3E0',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#3F6653',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'media-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'media-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'media-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,600;0,5..1200,700;1,5..1200,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0.01; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .reveal-on-scroll {
+      opacity: 1;
+      transform: translateY(0);
+      animation: fadeSlideUp 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-primary">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" style="background-image: url(&#39;images/image_3.png&#39;); background-attachment: fixed; background-size: cover; background-position: center;" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Editorial Header (Shell Parity) -->
+    <header class="sticky top-0 z-40 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../lumbung-muda-beranda/LumbungMudaBeranda.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+          <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center transition-transform duration-state-change group-hover:scale-105">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">potted_plant</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm">Petani Muda Sleman</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PORTAL AGRITECH • 2026</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../lumbung-muda-beranda/LumbungMudaBeranda.html#berita-sleman" class="font-label text-label-lg text-light-tertiary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Berita Tani</span>
+          </a>
+          <a href="../lumbung-muda-beranda/LumbungMudaBeranda.html#inovasi-2026" class="font-label text-label-lg text-light-on-surface hover:text-terracotta-harvest transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Teknologi &amp; Tanaman</span>
+          </a>
+          <a href="#profil-lengkap" class="font-label text-label-lg text-light-on-surface hover:text-terracotta-harvest transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Profil Sleman</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="../lumbung-muda-beranda/LumbungMudaBeranda.html" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-md py-2 rounded font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Kembali ke Beranda</span>
+          </a>
+
+          <button type="button" id="mobile-menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="../lumbung-muda-beranda/LumbungMudaBeranda.html" class="py-2 font-label text-label-lg text-light-on-surface">Beranda</a>
+        <a href="#isi-berita" class="py-2 font-label text-label-lg text-light-on-surface">Isi Liputan</a>
+        <a href="#profil-lengkap" class="py-2 font-label text-label-lg text-light-on-surface">Profil Petani</a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Contextual Breadcrumb & Article Header -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-lg reveal-on-scroll is-visible">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <a href="../lumbung-muda-beranda/LumbungMudaBeranda.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-terracotta-harvest transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg">Semua Kabar Sleman</span>
+            </a>
+
+            <span id="detail-kicker" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm uppercase" data-design-text-token="mono-sm">
+              PT PETANI MILENIAL SLEMAN • EKOSISTEM OFFTAKER
+            </span>
+          </div>
+
+          <h1 id="detail-title" class="font-headline text-display-md-mobile md:text-display-lg text-light-on-surface text-balance max-w-4xl" data-design-text-token="display-lg">
+            PT Petani Milenial Sleman: Menjaga Harga Panen Lewat Skema Offtaker &amp; Kemitraan Ritel
+          </h1>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg text-body-md text-light-on-surface-variant">
+            <div class="inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">edit_note</span>
+              <span data-design-text-token="body-md">Oleh Redaksi Petani Muda Sleman</span>
+            </div>
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">LIPUTAN UTAMA</span>
+            <span class="font-mono text-mono-sm text-light-tertiary" data-design-text-token="mono-sm">SUMBER TERVERIFIKASI: FAPERTA UGM &amp; DP3 SLEMAN</span>
+          </div>
+
+          <!-- Hero Media Frame -->
+          <figure class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+            <img id="detail-hero-img" src="images/image_1.png" alt="Tim PT Petani Milenial Sleman dan pendamping UGM di depan armada distribusi agribisnis Sleman" class="w-full h-72 md:h-[460px] object-cover object-top">
+            <figcaption id="detail-caption" class="px-gutter-lg py-gutter-sm bg-light-surface-container-lowest border-t border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">
+              DOK. FAPERTA UGM / PT PETANI MILENIAL SLEMAN — Sinergi distribusi hasil panen petani muda Sleman bersama tim pendamping UGM.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Two-Column Editorial Content & Sticky Farmer Profile -->
+      <section id="isi-berita" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column: Full Editorial Story & Crop Specs (8 cols) -->
+          <article class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <p id="detail-lead" class="font-body text-title-lg text-light-on-surface text-pretty leading-relaxed" data-design-text-token="title-lg">
+              Berangkat dari persoalan klasik petani muda—kesulitan modal dan ketidakpastian harga saat panen raya—Forum Komunikasi Petani Milenial Sleman membentuk PT Petani Milenial Sleman sebagai wadah agrosociopreneur yang kini menghimpun lebih dari 1.500 anggota lintas kapanewon.
+            </p>
+
+            <p id="detail-p1" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              Dengan menggandeng Fakultas Pertanian UGM, Dinas Pertanian Pangan dan Perikanan (DP3) Kabupaten Sleman, serta jaringan ritel modern seperti Indomaret, para petani binaan seperti Merapi Farm, Ardana Garden, Gubuk Hydro, dan Murten Farm mendapatkan kepastian serapan panen (offtaker) dengan standar grading yang jelas.
+            </p>
+
+            <!-- Editorial Pull Quote -->
+            <blockquote class="p-gutter-lg rounded-md bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant">
+              <p id="detail-quote" class="font-headline text-headline-sm text-light-primary text-pretty mb-gutter-sm" data-design-text-token="headline-sm">
+                “Ketika ada kepastian offtaker dan pendampingan budidaya dari kampus maupun dinas, anak muda tidak lagi ragu menjadikan pertanian sebagai karier utama.”
+              </p>
+              <footer id="detail-quote-author" class="font-mono text-mono-sm text-light-on-secondary-container uppercase" data-design-text-token="mono-sm">
+                — FORUM KOMUNIKASI PETANI MILENIAL SLEMAN
+              </footer>
+            </blockquote>
+
+            <h2 class="font-headline text-headline-md text-light-on-surface pt-gutter-sm" data-design-text-token="headline-md">
+              Budidaya Terukur &amp; Kepastian Pasar Ritel
+            </h2>
+
+            <p id="detail-p2" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              Salah satu bukti nyata kolaborasi ini terlihat pada komoditas semangka non-biji berbobot 4–6 kg per buah serta sayuran hidroponik dan melon green house yang rutin memasok gerai ritel di kisaran harga Rp17.000–Rp20.000/kg, menjaga kesejahteraan petani muda Sleman tetap berkelanjutan.
+            </p>
+
+            <!-- Crop & Yield Comparison Card -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Ragam Komoditas &amp; Program Nyata Sleman</span>
+                <span class="font-mono text-mono-sm text-terracotta-harvest" data-design-text-token="mono-sm">DATA TERVERIFIKASI</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">SLEMAN • SEMANGKA NON-BIJI</span>
+                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">4–6 kg / Buah</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Wiwitan panen &amp; serapan ritel Rp17–20rb/kg</span>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">DP3 SLEMAN • DRONE PERTANIAN</span>
+                  <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Mekanisasi Tani</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Penyemprotan presisi untuk regenerasi petani</span>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">CANGKRINGAN • KOPI MERAPI</span>
+                  <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pasca-Panen UGM</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pendampingan mutu kopi lereng Merapi</span>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">GODEAN &amp; PAKEM • HORTIKULTURA</span>
+                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">50+ Petani</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Green house melon, hidroponik &amp; sukulen</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Related Stories Switcher -->
+            <div class="pt-gutter-lg border-t border-light-outline-variant flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Baca Juga Liputan Sleman Lainnya</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <button type="button" onclick="switchArticle(&#39;drone-sleman&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left group bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-light-primary">
+                  <span class="font-mono text-mono-sm text-terracotta-harvest" data-design-text-token="mono-sm">DP3 SLEMAN • DRONE PERTANIAN</span>
+                  <span class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="headline-sm">
+                    Pemkab Sleman Dorong Drone Pertanian untuk Tarik Minat Generasi Muda
+                  </span>
+                </button>
+
+                <button type="button" onclick="switchArticle(&#39;wiwitan-semangka&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left group bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-light-primary">
+                  <span class="font-mono text-mono-sm text-terracotta-harvest" data-design-text-token="mono-sm">SLEMAN • WIWITAN PANEN</span>
+                  <span class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="headline-sm">
+                    Wiwitan Panen Semangka Non-Biji Petani Milenial Sleman Bersama UGM
+                  </span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Column: Sticky Profil Petani Modern Sleman & Tech Specs (4 cols) -->
+          <aside id="profil-lengkap" class="lg:col-span-4 flex flex-col gap-gutter-lg lg:sticky lg:top-24">
+
+            <!-- Farmer Profile Switcher -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                <span class="font-mono text-mono-sm text-terracotta-harvest uppercase" data-design-text-token="mono-sm">PROFIL PENGGERAK SLEMAN</span>
+                <div class="inline-flex items-center gap-gutter-xs">
+                  <button type="button" id="btn-profile-taufik" onclick="switchFarmerProfile(&#39;taufik&#39;)" class="px-2.5 py-1 rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                    Taufik
+                  </button>
+                  <button type="button" id="btn-profile-isnaini" onclick="switchFarmerProfile(&#39;isnaini&#39;)" class="px-2.5 py-1 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-secondary-container">
+                    Isnaini
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-gutter-md">
+                <img id="profile-img" src="images/image_2.png" alt="Taufik Mawaddani dan budidaya melon green house Sleman" class="w-20 h-20 rounded-md object-cover object-top border border-light-outline-variant shrink-0">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 id="profile-name" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Taufik Mawaddani</h2>
+                  <span id="profile-role" class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">KETUA FORKOM PMS • MERAPI FARM</span>
+                </div>
+              </div>
+
+              <p id="profile-bio" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Ketua Forum Komunikasi Petani Milenial Sleman yang menghimpun 1.500+ anggota serta menjembatani akses permodalan, pendampingan UGM, dan kepastian pasar ritel.
+              </p>
+
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+                <div class="flex flex-col">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">JEJARING</span>
+                  <span id="profile-area" class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">1.500+ Anggota</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">UNIT USAHA</span>
+                  <span id="profile-crop" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Merapi Farm</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Field Tech Specifications Card -->
+            <div class="bg-light-primary text-light-on-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md border border-light-primary-container">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-harvest-amber" aria-hidden="true">handshake</span>
+                <h3 class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">Ekosistem Kemitraan</h3>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm font-mono text-mono-sm text-light-on-primary-container">
+                <li class="flex items-center justify-between border-b border-light-primary-container pb-2">
+                  <span>PENDAMPINGAN</span>
+                  <span class="text-light-on-primary">Faperta &amp; FIPB UGM</span>
+                </li>
+                <li class="flex items-center justify-between border-b border-light-primary-container pb-2">
+                  <span>DINAS PEMBINA</span>
+                  <span class="text-light-on-primary">DP3 Kab. Sleman</span>
+                </li>
+                <li class="flex items-center justify-between border-b border-light-primary-container pb-2">
+                  <span>SERAPAN PASAR</span>
+                  <span class="text-light-on-primary">Ritel Modern &amp; HORECA</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span>WILAYAH FOKUS</span>
+                  <span id="spec-district" class="text-light-on-primary">Kabupaten Sleman</span>
+                </li>
+              </ul>
+            </div>
+
+          </aside>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer (Shell Parity) -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-primary-container py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-harvest-amber" aria-hidden="true">potted_plant</span>
+            <span class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">Petani Muda Sleman 2026</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-primary-container max-w-prose" data-design-text-token="body-md">
+            Kanal berita independen dan etalase inovasi pertanian generasi muda Kabupaten Sleman, D.I. Yogyakarta.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-mono-sm text-light-on-primary-container">
+          <span>© 2026 PETANI MUDA SLEMAN</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="ce0239b9559f3fa6===../../images/farmer_dimas_pakem.jpg|||425e92acbd9de757===../../images/farmer_ratna_ngaglik.jpg|||935d5f8e0c289b36===../../images/news_drone_ngaglik.jpg|||e1a530f6d094b60f===../../images/news_wiwitan_semangka.jpg">
+    const mobileToggle = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileToggle && mobileMenu) {
+      mobileToggle.addEventListener('click', () => {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          mobileToggle.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    const PROFILES = {
+      taufik: {
+        name: 'Taufik Mawaddani',
+        role: 'KETUA FORKOM PMS • MERAPI FARM',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrB6nAsqKv7VgtBl6kYVTJQhrYG34BGlx7yTqjKTjPFrknqvhUE266H1z5Q5giMaSqLtBHbqbIt8JP-jKXI_khp2W9tBNcQw-Bau7cliaxGWEmKkKo_HTLLrr8jnbeH_gjKAtdRytETK-bn_uwGIQGxpHVmGO8mjixFtKooo_Y1xp2H-XT_QGp02IRCXwMXJL4d0iLD8Et04u9IDolh36Zpi7g5vdDa-OI4pEzsINPaeYyvfSvTjqTBkBysu',
+        bio: 'Ketua Forum Komunikasi Petani Milenial Sleman yang menghimpun 1.500+ anggota serta menjembatani akses permodalan, pendampingan UGM, dan kepastian pasar ritel.',
+        area: '1.500+ Anggota',
+        crop: 'Merapi Farm',
+        district: 'Kabupaten Sleman'
+      },
+      isnaini: {
+        name: 'Isnaini Baroroh',
+        role: 'DIREKTUR PT PMS • ARDANA GARDEN',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCvl9n13wo2b9Db55R71hFtqKdjwWTSFR_pxBgbSf9WbUtwj6Ng_LUouSgTAg_VKAF8YVlY6wHZ3k22FSgP1iBXuRxdBrz_kgva06yiN3amQV8s46Q9n0NXqIaJHZlNRDm483oLPeUX6t3w2Bsj-yYi0GY10HUXLiDCimQ5P0m1zMo5u6V1p3VYGmkHLCRk_KFp3i9IxfbEnwze_0hzkN_anxMBuBhGwouf0xQdSuWz8pecZ4seSaJQJVba6AbD',
+        bio: 'Direktur PT Petani Milenial Sleman sekaligus Ketua P4S Ardana Garden. Memberdayakan 50+ petani muda dan warga melalui sociopreneurship agribisnis farm-to-table.',
+        area: '50+ Petani',
+        crop: 'Ardana Garden',
+        district: 'Kabupaten Sleman'
+      }
+    };
+
+    function switchFarmerProfile(key) {
+      const p = PROFILES[key];
+      if (!p) return;
+      document.getElementById('profile-img').src = p.img;
+      document.getElementById('profile-name').textContent = p.name;
+      document.getElementById('profile-role').textContent = p.role;
+      document.getElementById('profile-bio').textContent = p.bio;
+      document.getElementById('profile-area').textContent = p.area;
+      document.getElementById('profile-crop').textContent = p.crop;
+      document.getElementById('spec-district').textContent = p.district;
+
+      const btnTaufik = document.getElementById('btn-profile-taufik');
+      const btnIsnaini = document.getElementById('btn-profile-isnaini');
+      if (key === 'taufik') {
+        btnTaufik.className = 'px-2.5 py-1 rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        btnIsnaini.className = 'px-2.5 py-1 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-secondary-container';
+      } else {
+        btnIsnaini.className = 'px-2.5 py-1 rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        btnTaufik.className = 'px-2.5 py-1 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-secondary-container';
+      }
+    }
+
+    const DETAIL_STORIES = {
+      'drone-sleman': {
+        kicker: 'DP3 SLEMAN • MEDIA CENTER SEMBADA',
+        title: 'Pemkab Sleman Dorong Drone Pertanian untuk Tarik Minat Generasi Muda',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrAsAjLjNelN2yjuu1_UObllhT_GoA-Gt51xrt8DTX8ffuy3LqKYvnyNmTUWtbJjHU8gOukvhhDUczBcOwN56TGudcBt3UjOHSMyVtFjIb5t-1l6q95wruCbSIUiSP6K66wvX9BEIyKi3p3PZ9Kgx1T-CtN942n2ncmmBbw9bKGkPpmxvBJJ3JnZxmOD6S7YHQb4TuW6ecuk5ZwXThRaMBWYNjJoGn_Ko231YquySgYhDswnXJCgPRQm3yY2nA',
+        caption: 'DOK. ANTARA NEWS — Penggunaan drone pertanian untuk efisiensi penyemprotan dan pemetaan lahan.',
+        lead: 'Dinas Pertanian, Pangan, dan Perikanan (DP3) Kabupaten Sleman mendorong pemanfaatan drone pertanian sebagai langkah mekanisasi modern untuk meningkatkan efisiensi lahan sekaligus menarik minat generasi muda terjun ke sektor tani.',
+        quote: '“Modernisasi alat pertanian seperti drone membantu kerja lapangan jauh lebih cepat dan terukur bagi petani muda Sleman.”',
+        quoteAuthor: '— PROGRAM MEKANISASI DP3 KABUPATEN SLEMAN'
+      },
+      'wiwitan-semangka': {
+        kicker: 'FAPERTA UGM • WIWITAN PANEN SLEMAN',
+        title: 'Wiwitan Panen Semangka Non-Biji Petani Milenial Sleman Bersama UGM',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBuASwcHYQ4H7Zsf0J1Uh-ONZ9IPD7Oz7hgKmv_VwYM3OOiG7d3Su_JhN8Js1e_P_jeR26mLDMpMZlpuP9abYKdDA_ct3wKOfUNbM6eEPSzZtT3ayZveZpeTS_XejCo71KxZiJeriSvc6atfP0pu0NV2-_areFvLRrMwqIrSDODO_6V0gkfLByvUf7EPm_u5kB815jZar23bxSMXRlM0XmU8FVEKkVF8zzmW-SFORkzUmDBzCzOQCsjPQ925P_UCg',
+        caption: 'DOK. FAPERTA UGM — Prosesi wiwitan panen semangka non-biji Petani Milenial Sleman.',
+        lead: 'Petani Milenial Sleman menggelar prosesi wiwitan panen semangka non-biji berbobot 4–6 kg per buah bersama akademisi Faperta UGM dan mitra ritel modern sebagai wujud sinergi hulu ke hilir.',
+        quote: '“Tradisi wiwitan kami padukan dengan standar mutu ritel modern agar hasil panen petani muda punya daya tawar yang kuat.”',
+        quoteAuthor: '— PETANI MILENIAL SLEMAN & FAPERTA UGM'
+      }
+    };
+
+    function switchArticle(id) {
+      const s = DETAIL_STORIES[id];
+      if (!s) return;
+      document.getElementById('detail-kicker').textContent = s.kicker;
+      document.getElementById('detail-title').textContent = s.title;
+      document.getElementById('detail-hero-img').src = s.img;
+      document.getElementById('detail-caption').textContent = s.caption;
+      document.getElementById('detail-lead').textContent = s.lead;
+      document.getElementById('detail-quote').textContent = s.quote;
+      document.getElementById('detail-quote-author').textContent = s.quoteAuthor;
+      if (id === 'wiwitan-semangka') switchFarmerProfile('isnaini');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    const revealEls = document.querySelectorAll('.reveal-on-scroll');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach((el) => observer.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add('is-visible'));
+    }
+  </script>
+
+
+</body></html>
