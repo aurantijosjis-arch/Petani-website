@@ -249,7 +249,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- Sticky Editorial Header (Shell Parity) -->
     <header id="site-header" class="sticky top-0 z-40 bg-light-surface/95 backdrop-blur-md border-b border-light-outline-variant transition-shadow duration-300">
       <div id="scroll-progress" class="h-1 w-0 bg-gradient-to-r from-light-primary via-harvest-amber to-terracotta-harvest transition-[width] duration-75 ease-out" aria-hidden="true"></div>
-      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
         <a href="../lumbung-muda-beranda/LumbungMudaBeranda.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded min-w-0">
           <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 transition-transform duration-state-change group-hover:scale-105">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">potted_plant</span>
@@ -309,7 +309,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <main class="flex-1">
 
       <!-- Contextual Breadcrumb & Article Header -->
-      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
+      <section class="max-w-6xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
         <div class="flex flex-col gap-gutter-lg reveal-on-scroll is-visible">
           <div class="flex flex-wrap items-center justify-between gap-gutter-md">
             <a href="../lumbung-muda-beranda/LumbungMudaBeranda.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-terracotta-harvest transition-colors duration-state-change">
@@ -346,7 +346,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Two-Column Editorial Content & Sticky Farmer Profile -->
-      <section id="isi-berita" class="scroll-mt-20 max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+      <section id="isi-berita" class="scroll-mt-20 max-w-6xl mx-auto px-gutter-md md:px-page-margin py-section">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
 
           <!-- Left Column: Full Editorial Story & Crop Specs (8 cols) -->
@@ -504,7 +504,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Editorial Footer (Shell Parity) -->
     <footer class="bg-light-primary text-light-on-primary border-t border-light-primary-container py-gutter-xl">
-      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
         <div class="flex flex-col gap-gutter-xs">
           <div class="flex items-center gap-gutter-sm">
             <span class="material-symbols-outlined text-title-lg text-harvest-amber" aria-hidden="true">potted_plant</span>
@@ -654,7 +654,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     document.querySelectorAll('img').forEach((img, idx) => {
       img.decoding = 'async';
-      if (idx > 0 && !img.hasAttribute('loading')) {
+      if (idx > 0 && img.id !== 'detail-hero-img' && img.id !== 'profile-img' && !img.hasAttribute('loading')) {
         img.loading = 'lazy';
       }
     });
